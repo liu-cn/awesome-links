@@ -232,6 +232,7 @@
 - [IT-Tools](https://it-tools.tech) — collection of useful online utilities for developers.
 - [CSVTool](https://csvtool.com) — browser-based tools for viewing, editing, and converting CSV files.
 - [123apps](https://123apps.com) — collection of online tools for editing and converting files.
+- [Qiayan Subtitle Quality Checker](https://tools.qiayanai.com/tools/subtitle-quality-checker/) — checks SRT and WebVTT files for overlapping cues, long lines and fast reading speeds.
 - [CustomGraph](https://customgraph.com) — generate and print custom graph paper and worksheets.
 - [VisuAlgo](https://visualgo.net) — visualizations of data structures and algorithms.
 - [ASCII Art Archive](https://asciiart.eu/image-to-ascii) — image-to-ASCII converter and ASCII art collection.
